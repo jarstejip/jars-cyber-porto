@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>JARS Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Background canvases -->
+  <canvas id="matrixCanvas"></canvas>
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- Audio assets (letakkan file di folder yg sama) -->
+  <audio id="bgMusic" src="music.mp3" loop></audio>
+  <audio id="hoverSound" src="hover.mp3"></audio>
+  <audio id="clickSound" src="click.mp3"></audio>
+
+  <div class="site">
+    <header class="hero">
+      <div class="left">
+        <div class="avatar-wrap">
+          <div class="avatar">
+            <img src="jz.jpg" alt="Avatar Hologram" />
+            <div class="scanline"></div>
+            <div class="holo-glow"></div>
+          </div>
+        </div>
+
+        <h1 class="glitch" data-text="JARS TEJI">JARS</h1>
+        <p class="role">Frontend</p>
+
+        <div class="hero-cta">
+          <button class="neon-btn" id="projectsBtn">🚀 Projects</button>
+          <button class="neon-btn" id="toggleMusicBtn">🔊 Pause Music</button>
+        </div>
+
+        <p class="intro">
+          Saya menciptakan pengalaman web futuristik: antarmuka bercahaya, hologram interaktif, dan visual yang bercerita.
+          Scroll untuk melihat proyek, pengalaman, dan kemampuan teknis saya.
+        </p>
+      </div>
+
+      <div class="right">
+        <div class="stats">
+          <div class="stat">
+            <h3>5+</h3><p>Projects</p>
+          </div>
+          <div class="stat">
+            <h3>1/2</h3><p>Years Experience</p>
+          </div>
+          <div class="stat">
+            <h3>100%</h3><p>Responsive</p>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about" class="panel">
+      <h2>tentang Saya</h2>
+      <p>
+        Saya adalah pengembang & desainer yang menggabungkan seni dan teknik. Fokus pada interaksi, performa, dan estetika.Saya membangun UI yang cepat, mudah diakses, dan memorable — untuk brand, game, maupun proyek eksperimental.
+      </p>
+
+      <div class="two-col">
+        <div>
+          <h3>fisolofi</h3>
+          <p>
+            Desain harus komunikatif: warna, gerak, dan suara bekerja bersama untuk menghadirkan pengalaman
+            yang tak terlupakan. Saya percaya pada minimal footprint (size & perf) walau visual kaya efek.
+          </p>
+        </div>
+        <div>
+          <h3>Tools & Tech</h3>
+          <ul>
+            <li>HTML5, CSS3, Vanilla JS</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-card"><h4>Frontend</h4><p>HTML/CSS/JS</p></div>
+        <div class="skill-card"><h4>Design</h4><p>Figma</p></div>
+        <div class="skill-card"><h4>Backend</h4><p>Mysql</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="panel">
+      <h2>projek unggulan</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>Neon Portfolio</h3>
+          <p>Personal portfolio with hologram avatar, neon UI, and smooth interactions.</p>
+          <p class="meta">HTML • CSS • JS • Responsive</p>
+        </article>
+
+        <article class="project">
+          <h3>Hologram UI Kit</h3>
+          <p>Reusable components for holographic buttons, cards, and scanlines.</p>
+          <p class="meta">Design System • Accessible • Themed</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="panel">
+      <h2>Experience</h2>
+        <div class="item">
+          <time>2024–2025</time>
+          <div><h4>Frontend Engineer</h4><p>Membuat tampilan web yang menarik</p></div>
+        </div>
+        <div class="item">
+          <time>2024–2025</time>
+          <div><h4>Student Dev</h4><p>Eksperimen visual dan game jam, memperkuat dasar algoritma & grafis.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="panel">
+      <h2>kontak</h2>
+      <p>Ingin bekerja sama? Mari ngobrol.</p>
+      <p>Email: <a href="mailto:contact@jarsteji.dev">contact@jarsteji.dev</a></p>
+      <div class="contact-grid">
+        <a class="contact-card" href="#" target="_blank">JARSTEJIP</a>
+        <a class="contact-card" href="#" target="_blank">js_v2xt</a>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <p>© 2025 JARS.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
